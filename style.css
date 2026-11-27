@@ -1,0 +1,104 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #8b1e4b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+/* Section headings */
+h2 {
+    color: #8b1e4b;
+    margin-bottom: 20px;
+}
+
+/* Product catalogue */
+#productCatalogue {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* Product cards */
+.product-card {
+    background-color: #fff0f5;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #e5b5c8;
+}
+
+/* Buttons */
+button {
+    background-color: #8b1e4b;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #641333;
+}
+
+/* Cart items */
+#cartItems {
+    margin-bottom: 20px;
+}
+
+#cartItems p {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Total price */
+#totalPrice {
+    color: #8b1e4b;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Font preference selector */
+select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Footer */
+footer {
+    background-color: #8b1e4b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

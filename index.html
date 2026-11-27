@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>STJ Fragrance Shopping Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>STJ Fragrance</h1>
+        <p>Welcome to our online perfume store!</p>
+        <h2 id="welcomeMessage"></h2>
+    </header>
+
+    <main>
+
+        <!-- Font preference -->
+        <section>
+            <h2>Choose Your Font</h2>
+
+            <select id="fontPreference">
+                <option value="Arial">Arial</option>
+                <option value="Times New Roman">Times New Roman</option>
+                <option value="Georgia">Georgia</option>
+            </select>
+        </section>
+
+        <!-- Product catalogue -->
+        <section>
+            <h2>Our Products</h2>
+
+            <div id="productList">
+
+                <div class="product">
+                    <h3>Pocket Perfume</h3>
+                    <p>Price: R50</p>
+                    <button onclick="addToCart('Pocket Perfume', 50)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="product">
+                    <h3>30ml Perfume</h3>
+                    <p>Price: R70</p>
+                    <button onclick="addToCart('30ml Perfume', 70)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="product">
+                    <h3>Roll-on</h3>
+                    <p>Price: R30</p>
+                    <button onclick="addToCart('Roll-on', 30)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="product">
+                    <h3>Reed Diffuser</h3>
+                    <p>Price: R100</p>
+                    <button onclick="addToCart('Reed Diffuser', 100)">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Shopping cart -->
+        <section>
+            <h2>Shopping Cart</h2>
+
+            <div id="cartItems">
+                Your cart is empty.
+            </div>
+
+            <h3 id="totalPrice">Total: R0.00</h3>
+
+            <button onclick="clearCart()">
+                Clear Cart
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 STJ Fragrance</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
